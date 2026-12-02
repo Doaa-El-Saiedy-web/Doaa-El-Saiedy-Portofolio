@@ -773,7 +773,7 @@ img { max-width: 100%; height: auto; display: block; }
 
 .project-card {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-3xl);
   align-items: start;
   padding: var(--space-3xl);
@@ -792,7 +792,64 @@ img { max-width: 100%; height: auto; display: block; }
 .project-card--reverse { direction: rtl; }
 .project-card--reverse > * { direction: ltr; }
 
-.project-card__content { display: flex; flex-direction: column; gap: var(--space-lg); }
+.project-card__visual {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.project-card__image {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-lg);
+  transition: transform var(--transition-slow);
+}
+
+.project-card:hover .project-card__image { transform: scale(1.02); }
+
+.project-card__video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+}
+
+.project-card__play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80px;
+  height: 80px;
+  background: var(--gradient-button);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  cursor: pointer;
+  border: none;
+  box-shadow: var(--shadow-lg);
+  transition: all var(--transition-base);
+  z-index: 2;
+}
+
+.project-card__play-btn:hover {
+  transform: translate(-50%, -50%) scale(1.1);
+  box-shadow: var(--shadow-xl);
+}
+
+.project-card__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  grid-column: 1 / -1;
+  width: 100%;
+  min-width: 0;
+}
 
 .project-card__meta {
   display: flex;
@@ -897,6 +954,16 @@ img { max-width: 100%; height: auto; display: block; }
 }
 
 .project-screenshot:hover img { transform: scale(1.05); }
+
+.project-card {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.project-card > .project-card__content {
+  grid-column: 1 / -1;
+  width: 100%;
+  min-width: 0;
+}
 
 /* --- YouTube Embed --- */
 .youtube-embed-wrapper {
