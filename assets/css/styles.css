@@ -1326,3 +1326,27 @@ img { max-width: 100%; height: auto; display: block; }
 .hero__description { animation-delay: 0.3s; }
 .hero__actions { animation-delay: 0.4s; }
 .hero__visual { animation-delay: 0.5s; }
+
+
+/* --- Final project layout override: full-width single-column card --- */
+.project-card {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+.project-card > .project-card__content {
+  display: flex !important;
+  flex-direction: column !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  grid-column: auto !important;
+}
+
+.project-card__features,
+.project-card__actions {
+  width: 100%;
+  max-width: none;
+}
+
