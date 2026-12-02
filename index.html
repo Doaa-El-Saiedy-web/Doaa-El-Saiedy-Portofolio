@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="D.E Portfolio - Data Analyst specializing in Power BI, SQL, Excel, and Data Visualization. Featuring the Social Media & Screen Time Analysis project.">
+  <meta name="description" content="D.E Portfolio - Data Analyst specializing in Power BI, SQL, Excel, and Data Visualization. Featuring the AI Tools & Student Productivity project.">
   <meta name="theme-color" content="#A45CDE">
   <title>D.E | Data Analyst Portfolio</title>
 
@@ -344,7 +344,7 @@
         <header class="section__header">
           <span class="section__tag">Projects</span>
           <h2 id="projects-title" class="section__title">Featured Project</h2>
-          <p class="section__description">Interactive data analytics exploring social media usage and screen time patterns among students.</p>
+          <p class="section__description">Interactive data analytics exploring the use of Artificial Intelligence tools among students.</p>
         </header>
 
         <!-- Project Card -->
@@ -365,10 +365,10 @@
               <span class="project-card__tag">Data Analysis</span>
             </div>
 
-            <h3 id="project1-title" class="project-card__title">Social Media & Screen Time Analysis</h3>
+            <h3 id="project1-title" class="project-card__title">AI Tools & Student Productivity</h3>
 
             <p class="project-card__description">
-              An interactive data analytics project exploring social media usage and screen time patterns among students, examining their relationship with productivity, academic performance, well-being, and digital habits.
+              An interactive data analytics project exploring the use of Artificial Intelligence tools among students and examining their relationship with productivity, time savings, academic performance, trust, and potential risks.
             </p>
 
             <div class="project-card__features">
@@ -383,8 +383,8 @@
                   </svg>
                 </div>
                 <div>
-                  <h4 class="project-card__feature-title">Dashboard Sections</h4>
-                  <p class="project-card__feature-desc">Overview, Productivity Gains, Risks & Context, Usage & Trust</p>
+                  <h4 class="project-card__feature-title">Project Objectives</h4>
+                  <p class="project-card__feature-desc">Explore AI tool usage patterns, analyze productivity gains, investigate time savings, examine AI dependency and stress, explore trust in AI</p>
                 </div>
               </div>
 
@@ -396,8 +396,8 @@
                   </svg>
                 </div>
                 <div>
-                  <h4 class="project-card__feature-title">Key Analysis Areas</h4>
-                  <p class="project-card__feature-desc">Usage Patterns, Productivity, Time Savings, Dependency, Stress & Sleep, Trust & Fact-Checking, Academic Performance</p>
+                  <h4 class="project-card__feature-title">Tools & Technologies</h4>
+                  <p class="project-card__feature-desc">Microsoft Power BI, Data Visualization, Data Analysis</p>
                 </div>
               </div>
 
@@ -411,19 +411,31 @@
                   </svg>
                 </div>
                 <div>
-                  <h4 class="project-card__feature-title">Deliverables</h4>
-                  <p class="project-card__feature-desc">Interactive Power BI Dashboard, Project Presentation, Video Demonstration, 4 Dashboard Screenshots</p>
+                  <h4 class="project-card__feature-title">Dashboard Sections</h4>
+                  <p class="project-card__feature-desc">Overview, Productivity Gains, Risks & Context, Usage & Trust</p>
                 </div>
               </div>
             </div>
 
             <div class="project-card__actions">
-              <a href="assets/docs/Social Media & Screen Time.pbix" class="btn btn--primary" download>Download PBIX File</a>
               <a href="assets/docs/Presentation.pdf" class="btn btn--secondary" target="_blank" rel="noopener">View Presentation</a>
-              <a href="assets/docs/Project Video.mp4" class="btn btn--ghost" target="_blank" rel="noopener">Watch Video</a>
+              <button class="btn btn--ghost project-video-btn" type="button">Watch Video</button>
             </div>
           </div>
         </article>
+
+        <!-- YouTube Embed Modal -->
+        <div class="youtube-modal" id="youtube-modal" style="display:none;">
+          <div class="youtube-container">
+            <button class="youtube-close" id="youtube-close" aria-label="Close video">&times;</button>
+            <iframe
+              src="https://www.youtube.com/embed/J0Q8UMmUJ4g"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              title="AI Tools & Student Productivity Project Video"></iframe>
+          </div>
+        </div>
 
         <!-- Screenshots Gallery -->
         <div class="project-screenshots">

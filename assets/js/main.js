@@ -254,7 +254,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initFeaturedSkillsAnimation();
   initSmoothScroll();
   initLightbox();
-  initVideoPlayButtons();
   initContactLinks();
 });
 
