@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="D.E Portfolio - Data Analyst specializing in Power BI, SQL, Excel, and Data Visualization. Featuring the Social Media & Screen Time Analysis project.">
+  <meta name="theme-color" content="#A45CDE">
+  <title>D.E | Data Analyst Portfolio</title>
+
+  <!-- Preconnect for fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <!-- Skip Link for Accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="header" role="banner">
+    <div class="header__inner">
+      <a href="#" class="logo" aria-label="D.E Portfolio - Home">
+        <span class="logo__mark" aria-hidden="true">D.E</span>
+        D.E Portfolio
+      </a>
+
+      <nav class="nav" id="main-nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link" aria-current="page">Home</a></li>
+          <li><a href="#about" class="nav__link">About Me</a></li>
+          <li><a href="#projects" class="nav__link">Projects</a></li>
+        </ul>
+        <a href="#contact" class="btn btn--secondary nav__cta">Get In Touch</a>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-nav">
+        <span class="mobile-menu-btn__line" aria-hidden="true"></span>
+        <span class="mobile-menu-btn__line" aria-hidden="true"></span>
+        <span class="mobile-menu-btn__line" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content" class="main" role="main">
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="hero__inner">
+        <div class="hero__content">
+          <div class="hero__tag">
+            <span aria-hidden="true"></span>
+            Data Analyst Portfolio
+          </div>
+          <h1 id="hero-title" class="hero__title">
+            Turning Data
+            <span class="hero__title-emphasis">Into Meaningful Insights</span>
+          </h1>
+          <p class="hero__description">
+            I am a Data Analyst passionate about transforming raw data into meaningful insights through data analysis, visualization, and interactive dashboards. Skilled in Excel, Power Query, SQL, and Power BI.
+          </p>
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">View My Projects</a>
+            <a href="#about" class="btn btn--secondary">Learn More About Me</a>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__image-wrapper">
+            <img src="assets/images/profile-photo.png" alt="Doaa El-Saiedy - Data Analyst" class="hero__image" loading="eager">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FEATURED SKILLS ========== -->
+    <section class="featured-skills" aria-labelledby="featured-skills-title">
+      <div class="container">
+        <h2 id="featured-skills-title" class="visually-hidden">Featured Skills</h2>
+        <ul class="featured-skills__list" role="list">
+          <li class="featured-skills__item">
+            <svg class="featured-skills__icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+              <polyline points="10 9 9 9 8 9"></polyline>
+            </svg>
+            Microsoft Excel
+          </li>
+          <li class="featured-skills__item">
+            <svg class="featured-skills__icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 7V4h16v3"></path>
+              <path d="M9 20h6"></path>
+              <path d="M12 4v16"></path>
+            </svg>
+            Power Query
+          </li>
+          <li class="featured-skills__item">
+            <svg class="featured-skills__icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1 0-4h13"></path>
+              <path d="M8 13H5a2 2 0 0 1 0-4h3"></path>
+              <path d="M3 10h18"></path>
+              <path d="M15 3v4"></path>
+              <path d="M9 3v4"></path>
+            </svg>
+            Power BI
+          </li>
+          <li class="featured-skills__item">
+            <svg class="featured-skills__icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+            SQL
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ME SECTION ========== -->
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__tag">About Me</span>
+          <h2 id="about-title" class="section__title">Get to Know Me</h2>
+          <p class="section__description">Background, skills, services, education, and ways to connect.</p>
+        </header>
+
+        <div class="about__grid">
+          <!-- Profile Image & Intro -->
+          <div class="about__image-wrapper" aria-hidden="true">
+            <img src="assets/images/profile-photo.png" alt="" class="about__image" loading="lazy">
+          </div>
+
+          <div class="about__content">
+            <div class="about__intro">
+              <p>
+                I am an aspiring Data Analyst with a background in Science and a passion for transforming data into meaningful insights.
+                Skilled in Excel, Power Query, SQL, and Power BI, I enjoy discovering patterns and presenting insights that support better decisions.
+              </p>
+            </div>
+
+            <!-- Technical Skills -->
+            <div class="skills-grid">
+              <div class="skills-category">
+                <h3 class="skills-category__title">
+                  <svg class="skills-category__icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                    <path d="M8 21h8"></path>
+                    <path d="M12 17v4"></path>
+                  </svg>
+                  Technical Skills
+                </h3>
+                <ul class="skills-list" role="list">
+                  <li class="skills-list__item"><span class="skills-list__dot" aria-hidden="true"></span> Microsoft Excel</li>
+                  <li class="skills-list__item"><span class="skills-list__dot" aria-hidden="true"></span> Power Query</li>
+                  <li class="skills-list__item"><span class="skills-list__dot" aria-hidden="true"></span> Power BI</li>
+                  <li class="skills-list__item"><span class="skills-list__dot" aria-hidden="true"></span> SQL</li>
+                  <li class="skills-list__item"><span class="skills-list__dot" aria-hidden="true"></span> Microsoft PowerPoint</li>
+                  <li class="skills-list__item"><span class="skills-list__dot" aria-hidden="true"></span> Microsoft Word</li>
+                  <li class="skills-list__item"><span class="skills-list__dot" aria-hidden="true"></span> Adobe Photoshop</li>
+                </ul>
+              </div>
+
+              <div class="skills-category">
+                <h3 class="skills-category__title">
+                  <svg class="skills-category__icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                  </svg>
+                  Soft Skills
+                </h3>
+                <ul class="skills-list" role="list">
+                  <li class="skills-list__item"><span class="skills-list__dot" aria-hidden="true"></span> Analytical Thinking</li>
+                  <li class="skills-list__item"><span class="skills-list__dot" aria-hidden="true"></span> Problem Solving</li>
+                  <li class="skills-list__item"><span class="skills-list__dot" aria-hidden="true"></span> Attention to Detail</li>
+                  <li class="skills-list__item"><span class="skills-list__dot" aria-hidden="true"></span> Communication</li>
+                  <li class="skills-list__item"><span class="skills-list__dot" aria-hidden="true"></span> Continuous Learning</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Services -->
+            <div class="skills-category">
+              <h3 class="skills-category__title">
+                <svg class="skills-category__icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+                My Services
+              </h3>
+              <div class="services-grid">
+                <article class="service-card">
+                  <div class="service-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
+                      <line x1="18" y1="20" x2="18" y2="10"></line>
+                      <line x1="12" y1="20" x2="12" y2="4"></line>
+                      <line x1="6" y1="20" x2="6" y2="14"></line>
+                    </svg>
+                  </div>
+                  <h4 class="service-card__title">Data Analysis</h4>
+                  <p class="service-card__description">Turning data into meaningful insights.</p>
+                </article>
+
+                <article class="service-card">
+                  <div class="service-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
+                      <polyline points="22 4 14 10 10 4"></polyline>
+                      <polyline points="22 20 14 14 10 20"></polyline>
+                      <line x1="14" y1="10" x2="14" y2="20"></line>
+                      <line x1="10" y1="4" x2="10" y2="14"></line>
+                    </svg>
+                  </div>
+                  <h4 class="service-card__title">Data Cleaning</h4>
+                  <p class="service-card__description">Cleaning and organizing data for accurate analysis.</p>
+                </article>
+
+                <article class="service-card">
+                  <div class="service-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
+                      <line x1="18" y1="20" x2="18" y2="10"></line>
+                      <line x1="12" y1="20" x2="12" y2="4"></line>
+                      <line x1="6" y1="20" x2="6" y2="14"></line>
+                    </svg>
+                  </div>
+                  <h4 class="service-card__title">Data Visualization</h4>
+                  <p class="service-card__description">Creating interactive dashboards using Power BI.</p>
+                </article>
+
+                <article class="service-card">
+                  <div class="service-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
+                      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                      <polyline points="14 2 14 8 20 8"></polyline>
+                      <line x1="16" y1="13" x2="8" y2="13"></line>
+                      <line x1="16" y1="17" x2="8" y2="17"></line>
+                    </svg>
+                  </div>
+                  <h4 class="service-card__title">Excel Reporting</h4>
+                  <p class="service-card__description">Creating professional reports and analyzing data.</p>
+                </article>
+
+                <article class="service-card">
+                  <div class="service-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
+                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    </svg>
+                  </div>
+                  <h4 class="service-card__title">Business Insights</h4>
+                  <p class="service-card__description">Discovering trends and supporting data-driven decisions.</p>
+                </article>
+              </div>
+            </div>
+
+            <!-- Education -->
+            <div class="skills-category">
+              <h3 class="skills-category__title">
+                <svg class="skills-category__icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+                Education
+              </h3>
+              <ul class="education-list" role="list">
+                <li class="education-item">
+                  <div class="education-item__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
+                      <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                      <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                    </svg>
+                  </div>
+                  <div class="education-item__details">
+                    <p class="education-item__degree">Diploma in Biochemistry</p>
+                    <p class="education-item__school">South Valley University</p>
+                    <time class="education-item__date">October 2020 – October 2021</time>
+                  </div>
+                </li>
+
+                <li class="education-item">
+                  <div class="education-item__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
+                      <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                      <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                    </svg>
+                  </div>
+                  <div class="education-item__details">
+                    <p class="education-item__degree">Bachelor's Degree in Science – Zoology Department</p>
+                    <p class="education-item__school">South Valley University</p>
+                    <time class="education-item__date">October 2015 – June 2019</time>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Contact Links -->
+            <div id="contact" class="skills-category">
+              <h3 class="skills-category__title">
+                <svg class="skills-category__icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                Let's Connect
+              </h3>
+              <div class="contact-links">
+                <a href="https://www.linkedin.com/in/doaa-el-saiedy-3b036a439" target="_blank" rel="noopener noreferrer" class="contact-link">
+                  <svg class="contact-link__icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                  </svg>
+                  LinkedIn
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=100010193165729&locale=ar_AR" target="_blank" rel="noopener noreferrer" class="contact-link">
+                  <svg class="contact-link__icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                  </svg>
+                  Facebook
+                </a>
+                <a href="mailto:haggaghaggag634@gmail.com" class="contact-link">
+                  <svg class="contact-link__icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                  Email
+                </a>
+                <a href="https://wa.me/201015720528" target="_blank" rel="noopener noreferrer" class="contact-link">
+                  <svg class="contact-link__icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.611-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.465 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.194 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378 3.43 3.43 0 00-.347-.646c-.049-.03-.098-.049-.15-.098-.049-.03-.198-.104-.396-.248-.443-.321-.723-.815-.972-1.33-.272-.594-.37-.674-.42-.766-.075-.124-.299-.173-.87-.173-.446 0-.892.099-1.19.397-.447.447-.846.99-1.244 1.713-.397.723-.645 1.778-.57 3.204.074 1.425.74 3.3 2.122 4.46.49.412 1.079.775 1.666 1.074.57.297 1.114.52 1.49.67.397.148.646.173.944.049.297-.124.87-.397 1.14-.892.497-.892 1.094-2.36 1.213-3.073.125-.766.148-1.689.073-2.031a3.41 3.41 0 00-.47-.669c-.125-.1-.273-.173-.57-.247-.713-.222-1.52-.47-2.36-.718"/>
+                  </svg>
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS SECTION ========== -->
+    <section id="projects" class="section projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__tag">Projects</span>
+          <h2 id="projects-title" class="section__title">Featured Project</h2>
+          <p class="section__description">Interactive data analytics exploring social media usage and screen time patterns among students.</p>
+        </header>
+
+        <!-- Project Card -->
+        <article class="project-card" aria-labelledby="project1-title">
+          <div class="project-card__visual">
+            <img src="assets/images/Dashboard Screenshots 1.jpeg" alt="Social Media & Screen Time Analysis Dashboard Overview" class="project-card__image" loading="lazy">
+            <button class="project-card__play-btn" aria-label="Watch project video demonstration">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+              </svg>
+            </button>
+          </div>
+
+          <div class="project-card__content">
+            <div class="project-card__meta">
+              <span class="project-card__tag">Power BI</span>
+              <span class="project-card__tag">Data Visualization</span>
+              <span class="project-card__tag">Data Analysis</span>
+            </div>
+
+            <h3 id="project1-title" class="project-card__title">Social Media & Screen Time Analysis</h3>
+
+            <p class="project-card__description">
+              An interactive data analytics project exploring social media usage and screen time patterns among students, examining their relationship with productivity, academic performance, well-being, and digital habits.
+            </p>
+
+            <div class="project-card__features">
+              <div class="project-card__feature">
+                <div class="project-card__feature-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1 0-4h13"></path>
+                    <path d="M8 13H5a2 2 0 0 1 0-4h3"></path>
+                    <path d="M3 10h18"></path>
+                    <path d="M15 3v4"></path>
+                    <path d="M9 3v4"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="project-card__feature-title">Dashboard Sections</h4>
+                  <p class="project-card__feature-desc">Overview, Productivity Gains, Risks & Context, Usage & Trust</p>
+                </div>
+              </div>
+
+              <div class="project-card__feature">
+                <div class="project-card__feature-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M12 6v6l4 2"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="project-card__feature-title">Key Analysis Areas</h4>
+                  <p class="project-card__feature-desc">Usage Patterns, Productivity, Time Savings, Dependency, Stress & Sleep, Trust & Fact-Checking, Academic Performance</p>
+                </div>
+              </div>
+
+              <div class="project-card__feature">
+                <div class="project-card__feature-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="project-card__feature-title">Deliverables</h4>
+                  <p class="project-card__feature-desc">Interactive Power BI Dashboard, Project Presentation, Video Demonstration, 4 Dashboard Screenshots</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card__actions">
+              <a href="assets/docs/Social Media & Screen Time.pbix" class="btn btn--primary" download>Download PBIX File</a>
+              <a href="assets/docs/Presentation.pdf" class="btn btn--secondary" target="_blank" rel="noopener">View Presentation</a>
+              <a href="assets/docs/Project Video.mp4" class="btn btn--ghost" target="_blank" rel="noopener">Watch Video</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Screenshots Gallery -->
+        <div class="project-screenshots">
+          <h3 class="project-screenshots__title">Dashboard Screenshots</h3>
+          <div class="project-screenshots__grid" role="list">
+            <figure class="project-screenshot" role="listitem">
+              <img src="assets/images/Dashboard Screenshots 1.jpeg" alt="Dashboard Overview - Key metrics and summary statistics" loading="lazy">
+            </figure>
+            <figure class="project-screenshot" role="listitem">
+              <img src="assets/images/Dashboard Screenshots 2.jpeg" alt="Productivity Gains Analysis" loading="lazy">
+            </figure>
+            <figure class="project-screenshot" role="listitem">
+              <img src="assets/images/Dashboard Screenshots 3.jpeg" alt="Risks & Context Analysis" loading="lazy">
+            </figure>
+            <figure class="project-screenshot" role="listitem">
+              <img src="assets/images/Dashboard Screenshots 4.jpeg" alt="Usage & Trust Analysis" loading="lazy">
+            </figure>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#" class="footer__logo logo" aria-label="D.E Portfolio - Home">
+            <span class="logo__mark" aria-hidden="true">D.E</span>
+            D.E Portfolio
+          </a>
+          <p class="footer__description">
+            Data Analyst transforming raw data into meaningful insights through analysis, visualization, and interactive dashboards.
+          </p>
+          <div class="footer__social">
+            <a href="https://www.linkedin.com/in/doaa-el-saiedy-3b036a439" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+            </a>
+            <a href="https://www.facebook.com/profile.php?id=100010193165729&locale=ar_AR" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Facebook">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+            <a href="mailto:haggaghaggag634@gmail.com" class="footer__social-link" aria-label="Email">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </a>
+            <a href="https://wa.me/201015720528" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="WhatsApp">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.611-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.465 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.194 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378 3.43 3.43 0 00-.347-.646c-.049-.03-.098-.049-.15-.098-.049-.03-.198-.104-.396-.248-.443-.321-.723-.815-.972-1.33-.272-.594-.37-.674-.42-.766-.075-.124-.299-.173-.87-.173-.446 0-.892.099-1.19.397-.447.447-.846.99-1.244 1.713-.397.723-.645 1.778-.57 3.204.074 1.425.74 3.3 2.122 4.46.49.412 1.079.775 1.666 1.074.57.297 1.114.52 1.49.67.397.148.646.173.944.049.297-.124.87-.397 1.14-.892.497-.892 1.094-2.36 1.213-3.073.125-.766.148-1.689.073-2.031a3.41 3.41 0 00-.47-.669c-.125-.1-.273-.173-.57-.247-.713-.222-1.52-.47-2.36-.718"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer__title">Navigation</h4>
+          <ul class="footer__links">
+            <li><a href="#home" class="footer__link">Home</a></li>
+            <li><a href="#about" class="footer__link">About Me</a></li>
+            <li><a href="#projects" class="footer__link">Projects</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__title">Skills</h4>
+          <ul class="footer__links">
+            <li><a href="#about" class="footer__link">Microsoft Excel</a></li>
+            <li><a href="#about" class="footer__link">Power Query</a></li>
+            <li><a href="#about" class="footer__link">Power BI</a></li>
+            <li><a href="#about" class="footer__link">SQL</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__title">Contact</h4>
+          <ul class="footer__links">
+            <li><a href="mailto:haggaghaggag634@gmail.com" class="footer__link">Email</a></li>
+            <li><a href="https://www.linkedin.com/in/doaa-el-saiedy-3b036a439" target="_blank" rel="noopener noreferrer" class="footer__link">LinkedIn</a></li>
+            <li><a href="https://wa.me/201015720528" target="_blank" rel="noopener noreferrer" class="footer__link">WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2024 D.E Portfolio. All rights reserved.</p>
+        <nav class="footer__legal" aria-label="Legal links">
+          <a href="#" class="footer__legal-link">Privacy Policy</a>
+          <a href="#" class="footer__legal-link">Terms of Service</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
