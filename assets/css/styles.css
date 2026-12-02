@@ -1,5 +1,5 @@
 /* ========================================
-   D.E Portfolio - Brand Identity Styles
+   Doaa El-Saiedy Portfolio - Brand Identity Styles
    ======================================== */
 
 /* --- Brand Colors --- */
@@ -483,8 +483,8 @@ img { max-width: 100%; height: auto; display: block; }
 .hero__image-wrapper {
   position: relative;
   width: 100%;
-  max-width: 480px;
-  aspect-ratio: 1;
+  max-width: 420px;
+  aspect-ratio: 4 / 5;
   border-radius: var(--radius-xl);
   overflow: hidden;
   box-shadow: var(--shadow-xl);
@@ -504,7 +504,8 @@ img { max-width: 100%; height: auto; display: block; }
 .hero__image {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center;
 }
 
 /* --- Featured Skills --- */
@@ -557,7 +558,7 @@ img { max-width: 100%; height: auto; display: block; }
 
 .about__grid {
   display: grid;
-  grid-template-columns: 1fr 2fr;
+  grid-template-columns: 1fr;
   gap: var(--space-4xl);
   align-items: start;
 }
@@ -956,7 +957,10 @@ img { max-width: 100%; height: auto; display: block; }
 .youtube-player {
   position: relative;
   width: 100%;
-  padding-bottom: 56.25%;
+  max-width: 320px;
+  aspect-ratio: 9 / 16;
+  padding-bottom: 0;
+  margin: 20px auto;
   border-radius: var(--radius-lg);
   overflow: hidden;
   box-shadow: var(--shadow-lg);
@@ -981,6 +985,8 @@ img { max-width: 100%; height: auto; display: block; }
   height: 100%;
   border: none;
 }
+
+.youtube-modal {
   position: fixed;
   inset: 0;
   background: rgba(0, 0, 0, 0.95);
