@@ -1350,3 +1350,52 @@ img { max-width: 100%; height: auto; display: block; }
   max-width: none;
 }
 
+
+
+/* --- Portfolio project refinements --- */
+.project-card {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+}
+.project-card > .project-card__content {
+  display: flex !important;
+  flex-direction: column !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+}
+.project-card__features,
+.project-card__actions {
+  width: 100%;
+  max-width: 100%;
+}
+.project-card__actions {
+  align-items: center;
+}
+.project-download-btn {
+  display: inline-flex;
+  width: auto;
+  max-width: 260px;
+  min-height: 46px;
+  padding: 0.8rem 1.25rem;
+  white-space: normal;
+  text-align: center;
+  justify-content: center;
+}
+.project-screenshots {
+  width: 100%;
+  margin-top: var(--space-xl);
+}
+.project-screenshots__note {
+  margin: -0.5rem 0 var(--space-lg);
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+@media (max-width: 640px) {
+  .project-download-btn {
+    width: 100%;
+    max-width: 100%;
+  }
+}
