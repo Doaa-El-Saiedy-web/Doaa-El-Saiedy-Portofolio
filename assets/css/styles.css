@@ -1509,3 +1509,76 @@ img { max-width: 100%; height: auto; display: block; }
     grid-template-columns: 1fr;
   }
 }
+
+
+/* --- Sales Performance Dashboard project --- */
+.project-screenshots--sales {
+  margin-top: var(--space-xl);
+}
+
+.project-screenshot--dashboard {
+  aspect-ratio: auto;
+  height: auto;
+  cursor: zoom-in;
+  background: #879db6;
+}
+
+.project-screenshot--dashboard img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+}
+
+.sales-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-md);
+  margin-top: var(--space-md);
+}
+
+.sales-kpi {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 78px;
+  padding: var(--space-md);
+  text-align: center;
+  background: var(--color-bg-soft, #f7f0fc);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.sales-kpi__label {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+}
+
+.sales-kpi__value {
+  color: var(--color-primary);
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.project-download-btn--excel {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.project-download-btn--excel img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+@media (max-width: 640px) {
+  .sales-kpi-grid {
+    grid-template-columns: 1fr;
+  }
+}
