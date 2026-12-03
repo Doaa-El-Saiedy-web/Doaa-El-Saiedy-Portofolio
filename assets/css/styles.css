@@ -1630,3 +1630,17 @@ img { max-width: 100%; height: auto; display: block; }
   .skills-section .skills-grid { grid-template-columns: 1fr; }
 }
 .about__intro p + p { margin-top: var(--space-md); }
+
+
+/* Keep download icons consistent across all project cards. */
+.project-download-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.project-download-btn img {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+  object-fit: contain;
+}
