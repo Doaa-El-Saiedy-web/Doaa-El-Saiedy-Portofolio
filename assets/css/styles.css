@@ -1603,3 +1603,30 @@ img { max-width: 100%; height: auto; display: block; }
     flex-wrap: wrap;
   }
 }
+
+
+/* --- Reorganized layout: Projects > Skills > About > Contact --- */
+.skills-section { background: var(--gradient-primary); }
+.contact-section { background: var(--color-bg-primary); }
+.skills-section .skills-grid { align-items: start; }
+.contact-section .contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-md);
+}
+.project-card__list {
+  margin: 0;
+  padding-left: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.9375rem;
+  color: var(--color-text-muted);
+}
+.project-card__list strong { color: var(--color-text-primary); font-weight: 600; }
+@media (max-width: 768px) {
+  .skills-section .skills-grid { grid-template-columns: 1fr; }
+}
+.about__intro p + p { margin-top: var(--space-md); }
