@@ -1399,3 +1399,61 @@ img { max-width: 100%; height: auto; display: block; }
     max-width: 100%;
   }
 }
+
+
+/* --- Branded skill and project technology icons --- */
+.featured-skills__item { gap: 0.55rem; }
+.featured-skills__icon { display: block; }
+.project-card__meta--skills { align-items: center; row-gap: 0.65rem; }
+.project-card__tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  white-space: nowrap;
+}
+.project-card__tag img {
+  width: 17px;
+  height: 17px;
+  object-fit: contain;
+  flex: 0 0 17px;
+}
+.skill-symbol {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 17px;
+  height: 17px;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 13px;
+  line-height: 1;
+  background: var(--color-medium-violet);
+}
+.skill-symbol--analysis { background: var(--color-deep-purple); }
+.project-tools-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 0;
+}
+.project-tool {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 0.7rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  background: #fff;
+  color: var(--color-text-secondary);
+  font-size: 0.86rem;
+  font-weight: 500;
+}
+.project-tool img {
+  width: 17px;
+  height: 17px;
+  object-fit: contain;
+}
+@media (max-width: 480px) {
+  .project-card__meta--skills { justify-content: flex-start; }
+  .project-card__tag { white-space: normal; }
+}
