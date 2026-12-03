@@ -83,38 +83,28 @@
         <h2 id="featured-skills-title" class="visually-hidden">Featured Skills</h2>
         <ul class="featured-skills__list" role="list">
           <li class="featured-skills__item">
-            <svg class="featured-skills__icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-              <polyline points="14 2 14 8 20 8"></polyline>
-              <line x1="16" y1="13" x2="8" y2="13"></line>
-              <line x1="16" y1="17" x2="8" y2="17"></line>
-              <polyline points="10 9 9 9 8 9"></polyline>
-            </svg>
-            Microsoft Excel
+            <img class="featured-skills__icon" src="https://cdn.simpleicons.org/microsoftexcel/217346" alt="" loading="lazy" width="20" height="20">
+            <span>Microsoft Excel</span>
           </li>
           <li class="featured-skills__item">
-            <svg class="featured-skills__icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M4 7V4h16v3"></path>
-              <path d="M9 20h6"></path>
-              <path d="M12 4v16"></path>
-            </svg>
-            Power Query
+            <img class="featured-skills__icon" src="assets/images/power-query-icon.png" alt="Power Query" loading="lazy" width="20" height="20">
+            <span>Power Query</span>
           </li>
           <li class="featured-skills__item">
-            <svg class="featured-skills__icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1 0-4h13"></path>
-              <path d="M8 13H5a2 2 0 0 1 0-4h3"></path>
-              <path d="M3 10h18"></path>
-              <path d="M15 3v4"></path>
-              <path d="M9 3v4"></path>
-            </svg>
-            Power BI
+            <img class="featured-skills__icon" src="https://cdn.simpleicons.org/microsoftpowerbi/F2C811" alt="" loading="lazy" width="20" height="20">
+            <span>Power BI</span>
           </li>
           <li class="featured-skills__item">
-            <svg class="featured-skills__icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-            </svg>
-            SQL
+            <img class="featured-skills__icon" src="https://cdn.simpleicons.org/microsoftsqlserver/CC2927" alt="" loading="lazy" width="20" height="20">
+            <span>SQL</span>
+          </li>
+          <li class="featured-skills__item">
+            <img class="featured-skills__icon" src="https://cdn.simpleicons.org/microsoftpowerpoint/B7472A" alt="" loading="lazy" width="20" height="20">
+            <span>Microsoft PowerPoint</span>
+          </li>
+          <li class="featured-skills__item">
+            <img class="featured-skills__icon" src="https://cdn.simpleicons.org/microsoftpowerbi/F2C811" alt="" loading="lazy" width="20" height="20">
+            <span>DAX</span>
           </li>
         </ul>
       </div>
@@ -155,7 +145,7 @@
                   <li class="skills-list__item"><span class="skills-list__dot" aria-hidden="true"></span> Power BI</li>
                   <li class="skills-list__item"><span class="skills-list__dot" aria-hidden="true"></span> SQL</li>
                   <li class="skills-list__item"><span class="skills-list__dot" aria-hidden="true"></span> Microsoft PowerPoint</li>
-                  <li class="skills-list__item"><span class="skills-list__dot" aria-hidden="true"></span> Microsoft Word</li>
+                  <li class="skills-list__item"><span class="skills-list__dot" aria-hidden="true"></span> DAX</li>
                 </ul>
               </div>
 
@@ -338,17 +328,22 @@
       <div class="container">
         <header class="section__header">
           <span class="section__tag">Projects</span>
-          <h2 id="projects-title" class="section__title">Featured Project</h2>
+          <h2 id="projects-title" class="section__title">Final Project</h2>
           <p class="section__description">Interactive data analytics exploring the use of Artificial Intelligence tools among students.</p>
         </header>
 
         <!-- Project Card -->
         <article class="project-card" aria-labelledby="project1-title">
           <div class="project-card__content">
-            <div class="project-card__meta">
-              <span class="project-card__tag">Power BI</span>
-              <span class="project-card__tag">Data Visualization</span>
-              <span class="project-card__tag">Data Analysis</span>
+            <div class="project-card__meta project-card__meta--skills" aria-label="Project tools and skills">
+              <span class="project-card__tag"><img src="https://cdn.simpleicons.org/microsoftpowerbi/F2C811" alt="" loading="lazy">Power BI</span>
+              <span class="project-card__tag"><span class="skill-symbol skill-symbol--chart" aria-hidden="true">▥</span>Data Visualization</span>
+              <span class="project-card__tag"><span class="skill-symbol skill-symbol--analysis" aria-hidden="true">⌕</span>Data Analysis</span>
+              <span class="project-card__tag"><img src="https://cdn.simpleicons.org/microsoftexcel/217346" alt="" loading="lazy">Microsoft Excel</span>
+              <span class="project-card__tag"><img src="assets/images/power-query-icon.png" alt="Power Query" loading="lazy">Power Query</span>
+              <span class="project-card__tag"><img src="https://cdn.simpleicons.org/microsoftsqlserver/CC2927" alt="" loading="lazy">SQL</span>
+              <span class="project-card__tag"><img src="https://cdn.simpleicons.org/microsoftpowerpoint/B7472A" alt="" loading="lazy">Microsoft PowerPoint</span>
+              <span class="project-card__tag"><img src="https://cdn.simpleicons.org/microsoftpowerbi/F2C811" alt="" loading="lazy">DAX</span>
             </div>
 
             <h3 id="project1-title" class="project-card__title">AI Tools & Student Productivity</h3>
@@ -373,20 +368,20 @@
 
         <!-- Screenshots Gallery -->
         <div class="project-screenshots">
-          <h3 class="project-screenshots__title">Dashboard Screenshots</h3>
-          <p class="project-screenshots__note">Note: Screenshots 2 and 4 include filters.</p>
+          <h3 class="project-screenshots__title">Dashboard Pages</h3>
+          <p class="project-screenshots__note">Note: Pages 2 and 4 include filters.</p>
           <div class="project-screenshots__grid" role="list">
             <figure class="project-screenshot" role="listitem">
-              <img src="assets/images/Dashboard Screenshots 1.jpeg" alt="Dashboard Overview - Key metrics and summary statistics" loading="lazy">
+              <img src="assets/images/Dashboard Pages 1.jpeg" alt="Dashboard Overview - Key metrics and summary statistics" loading="lazy">
             </figure>
             <figure class="project-screenshot" role="listitem">
-              <img src="assets/images/Dashboard Screenshots 2.jpeg" alt="Productivity Gains Analysis" loading="lazy">
+              <img src="assets/images/Dashboard Pages 2.jpeg" alt="Productivity Gains Analysis" loading="lazy">
             </figure>
             <figure class="project-screenshot" role="listitem">
-              <img src="assets/images/Dashboard Screenshots 3.jpeg" alt="Risks & Context Analysis" loading="lazy">
+              <img src="assets/images/Dashboard Pages 3.jpeg" alt="Risks & Context Analysis" loading="lazy">
             </figure>
             <figure class="project-screenshot" role="listitem">
-              <img src="assets/images/Dashboard Screenshots 4.jpeg" alt="Usage & Trust Analysis" loading="lazy">
+              <img src="assets/images/Dashboard Pages 4.jpeg" alt="Usage & Trust Analysis" loading="lazy">
             </figure>
           </div>
         </div>
@@ -417,7 +412,14 @@
                 </div>
                 <div>
                   <h4 class="project-card__feature-title">Tools & Technologies</h4>
-                  <p class="project-card__feature-desc">Microsoft Power BI, Data Visualization, Data Analysis</p>
+                  <div class="project-tools-list" aria-label="Tools and technologies">
+                    <span class="project-tool"><img src="https://cdn.simpleicons.org/microsoftexcel/217346" alt="" loading="lazy">Microsoft Excel</span>
+                    <span class="project-tool"><img src="assets/images/power-query-icon.png" alt="Power Query" loading="lazy">Power Query</span>
+                    <span class="project-tool"><img src="https://cdn.simpleicons.org/microsoftpowerbi/F2C811" alt="" loading="lazy">Power BI</span>
+                    <span class="project-tool"><img src="https://cdn.simpleicons.org/microsoftsqlserver/CC2927" alt="" loading="lazy">SQL</span>
+                    <span class="project-tool"><img src="https://cdn.simpleicons.org/microsoftpowerpoint/B7472A" alt="" loading="lazy">Microsoft PowerPoint</span>
+                    <span class="project-tool"><img src="https://cdn.simpleicons.org/microsoftpowerbi/F2C811" alt="" loading="lazy">DAX</span>
+                  </div>
                 </div>
               </div>
 
@@ -438,7 +440,7 @@
             </div>
 
             <div class="project-card__actions">
-              <a href="assets/docs/Social Media & Screen Time.pbix" class="btn btn--secondary project-download-btn" download>Download Power BI File</a>
+              <a href="assets/docs/Social Media & Screen Time.pbix" class="btn btn--secondary project-download-btn" download="AI Tools &amp; Student Productivity.pbix">Download Power BI File</a>
             </div>
           </div>
         </article>
