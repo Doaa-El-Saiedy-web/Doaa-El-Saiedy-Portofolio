@@ -1582,3 +1582,24 @@ img { max-width: 100%; height: auto; display: block; }
     grid-template-columns: 1fr;
   }
 }
+
+
+/* --- About section: make Let's Connect span both cards --- */
+.skills-grid > #contact {
+  grid-column: 1 / -1;
+}
+
+.skills-grid > #contact .contact-links {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: var(--space-md);
+}
+
+@media (max-width: 520px) {
+  .skills-grid > #contact .contact-links {
+    flex-wrap: wrap;
+  }
+}
