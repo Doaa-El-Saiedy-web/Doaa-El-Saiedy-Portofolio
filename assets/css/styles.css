@@ -1457,3 +1457,55 @@ img { max-width: 100%; height: auto; display: block; }
   .project-card__meta--skills { justify-content: flex-start; }
   .project-card__tag { white-space: normal; }
 }
+
+
+/* --- User-requested image icons --- */
+.skills-list__icon {
+  width: 22px;
+  height: 22px;
+  flex: 0 0 22px;
+  object-fit: contain;
+  display: block;
+}
+
+.skills-list__icon--soft {
+  width: 20px;
+  height: 20px;
+  flex-basis: 20px;
+}
+
+.skills-category__image-icon {
+  object-fit: contain;
+  display: inline-block;
+}
+
+.contact-link__icon {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+  object-fit: contain;
+  display: block;
+}
+
+.footer__social-link img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  display: block;
+}
+
+.footer__grid {
+  grid-template-columns: 2fr 1fr 1fr;
+}
+
+@media (max-width: 1024px) {
+  .footer__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .footer__grid {
+    grid-template-columns: 1fr;
+  }
+}
